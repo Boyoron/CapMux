@@ -27,7 +27,7 @@ Single-cell RNA sequencing methods based on split-pool combinatorial barcoding e
 
 Install snakemake via mamba and activate environment
 ```bash
-mamba create -c conda-forge -c bioconda -n snakemake snakemake
+mamba create -c conda-forge -c bioconda -n snakemake snakemake git
 mamba activate snakemake
 ```
 
