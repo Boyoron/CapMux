@@ -2,6 +2,7 @@ channels:
   - conda-forge
   - bioconda
 dependencies:
+  - python = 3.11
   - gawk = 5.3.1    # GNU awk
   - coreutils = 9.5 # Contains paste, cp
   - gzip = 1.14     # Compression tools
