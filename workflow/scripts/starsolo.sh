@@ -174,7 +174,7 @@ STAR \
   --runDirPerm All_RWX \
   --outReadsUnmapped None \
   --outSAMtype BAM SortedByCoordinate \
-  --outSAMattributes NH HI nM AS CR UR CB UB sS sQ sM GX GN \
+  --outSAMattributes NH HI nM AS CR UR CB UB sS sQ sM sF GX GN \
   --outSAMunmapped Within \
   --soloType CB_UMI_Complex \
   --soloMultiMappers EM \
